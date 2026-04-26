@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qais Alkhatib — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">QA<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Qais Alkhatib</h1>
+      <p class="hero-role">
+        <span class="role-text" id="roleText"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-tagline">Building elegant solutions to complex problems</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <div class="scroll-indicator"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-avatar">
+            <span>QA</span>
+          </div>
+          <div class="about-badge">
+            <span class="badge-icon">✓</span>
+            <div>
+              <strong>Open to work</strong>
+              <p>Available for new opportunities</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p>
+            I'm a passionate <strong>software developer</strong> with a keen eye for detail and a love for crafting
+            seamless user experiences. I thrive at the intersection of design and engineering, turning ideas into
+            polished, performant products.
+          </p>
+          <p>
+            When I'm not writing code, you'll find me exploring new technologies, contributing to open-source projects,
+            or leveling up my skills with side projects that push creative boundaries.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <strong>3+</strong>
+              <span>Years Experience</span>
+            </div>
+            <div class="stat">
+              <strong>20+</strong>
+              <span>Projects Delivered</span>
+            </div>
+            <div class="stat">
+              <strong>10+</strong>
+              <span>Happy Clients</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Let's Work Together</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Do</span>
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card" data-animate>
+          <div class="skill-icon">🌐</div>
+          <h3>Frontend</h3>
+          <div class="skill-tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+            <span>React</span><span>TypeScript</span><span>Tailwind</span>
+          </div>
+        </div>
+        <div class="skill-card" data-animate>
+          <div class="skill-icon">⚙️</div>
+          <h3>Backend</h3>
+          <div class="skill-tags">
+            <span>Node.js</span><span>Python</span><span>REST APIs</span>
+            <span>PostgreSQL</span><span>MongoDB</span>
+          </div>
+        </div>
+        <div class="skill-card" data-animate>
+          <div class="skill-icon">🛠️</div>
+          <h3>Tools &amp; DevOps</h3>
+          <div class="skill-tags">
+            <span>Git</span><span>Docker</span><span>CI/CD</span>
+            <span>Linux</span><span>Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card" data-animate>
+          <div class="project-image" style="--clr: #6366f1;">
+            <span>01</span>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-tag">Web App</span>
+              <span class="project-tag">React</span>
+            </div>
+            <h3>Project Alpha</h3>
+            <p>A full-stack web application with real-time features, authentication, and an intuitive dashboard built with React and Node.js.</p>
+            <div class="project-links">
+              <a href="#" class="link-btn">Live Demo ↗</a>
+              <a href="#" class="link-btn link-btn-ghost">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-animate>
+          <div class="project-image" style="--clr: #8b5cf6;">
+            <span>02</span>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-tag">API</span>
+              <span class="project-tag">Python</span>
+            </div>
+            <h3>Project Beta</h3>
+            <p>A scalable REST API service with comprehensive documentation, rate limiting, and automated testing pipelines.</p>
+            <div class="project-links">
+              <a href="#" class="link-btn">Live Demo ↗</a>
+              <a href="#" class="link-btn link-btn-ghost">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-animate>
+          <div class="project-image" style="--clr: #ec4899;">
+            <span>03</span>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-tag">Mobile</span>
+              <span class="project-tag">TypeScript</span>
+            </div>
+            <h3>Project Gamma</h3>
+            <p>A cross-platform mobile application featuring offline capabilities, push notifications, and seamless sync.</p>
+            <div class="project-links">
+              <a href="#" class="link-btn">Live Demo ↗</a>
+              <a href="#" class="link-btn link-btn-ghost">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Say Hello</span>
+        <h2 class="section-title">Get in Touch</h2>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <p>Have a project in mind or want to collaborate? I'd love to hear from you. Drop me a message and I'll get back to you as soon as possible.</p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon">📧</span>
+              <a href="mailto:qais@example.com">qais@example.com</a>
+            </li>
+            <li>
+              <span class="contact-icon">🔗</span>
+              <a href="https://github.com/QA1S" target="_blank" rel="noopener noreferrer">github.com/QA1S</a>
+            </li>
+            <li>
+              <span class="contact-icon">🌍</span>
+              <span>Available worldwide (remote)</span>
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message →</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; built by <strong>Qais Alkhatib</strong></p>
+      <p class="footer-copy">&copy; <span id="year"></span> All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
